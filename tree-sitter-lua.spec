@@ -13,6 +13,7 @@ Summary:    Tree-sitter LUA parser library
 URL:        https://github.com/tree-sitter-grammars/tree-sitter-lua
 License:    MIT 
 Group:      System/Libraries/C_C++
+BuildRequires: make
 
 Provides:   %{libname} = %{EVRD}
 
