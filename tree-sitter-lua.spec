@@ -6,7 +6,7 @@
 %define     devname %mklibname tree-sitter-lua 
 
 Name:       %{libname} 
-Version:    0.2.0 
+Version:    0.5.0 
 Release:    1
 SOURCE0:    https://github.com/tree-sitter-grammars/tree-sitter-lua/archive/v%{version}.tar.gz
 Summary:    Tree-sitter LUA parser library   
@@ -87,6 +87,7 @@ done
 %{_libdir}/tree_sitter/*.so
 %license  LICENSE*
 %doc README*
+%{_datadir}/tree-sitter/queries/%{tslanguage}/
 
 # ───────────────────────────────────────────────────────────────────────────── #
 
